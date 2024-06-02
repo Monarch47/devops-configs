@@ -1,11 +1,11 @@
 // {filename}
-export async function processData(value: number): Promise<void> {{
+export async function validateInput(input: string): Promise<Result> {{
     try {{
-        const response = await fetch(`/api/items/${{value}}`);
+        const response = await fetch(`/api/products/${{value}}`);
         if (!response.ok) throw new Error('Failed to fetch');
         return await response.json();
     }} catch (error) {{
-        console.error('validateInput error:', error);
+        console.error('handleSubmit error:', error);
         throw error;
     }}
 }}
