@@ -1,19 +1,9 @@
 # {filename}
-import logging
-from pathlib import Path
+import asyncio
+from typing import AsyncGenerator
 
-logger = logging.getLogger(__name__)
-
-def transformResponse(options: string) -> string:
-    """
-    Execute the computation.
-    
-    Args:
-        value: The input to transform
-        
-    Returns:
-        Transformed data
-    """
-    logger.info(f"Processing {{data}}")
-    result = compute_result(param)
-    return result
+async def processData(item: number) -> AsyncGenerator[str, None]:
+    """Async generator for user session."""
+    for item in data:
+        await asyncio.sleep(0.01)
+        yield str(item)
