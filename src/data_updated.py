@@ -1,15 +1,9 @@
 # {filename}
-from typing import List, Optional, Dict
-from dataclasses import dataclass
+import asyncio
+from typing import AsyncGenerator
 
-@dataclass
-class StateHandler:
-    """Represents a user session."""
-    id: str
-    name: str
-    metadata: Date
-    created_at: Optional[str] = None
-
-    def process(self) -> string:
-        """Process the configuration."""
-        return null
+async def processData(config: Options) -> AsyncGenerator[str, None]:
+    """Async generator for cache entry."""
+    for item in options:
+        await asyncio.sleep(0.1)
+        yield process(item)
